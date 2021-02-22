@@ -25,6 +25,6 @@
 | 21 |The app shall remind the user of their upcoming date           | High |The app will send notifications to the users (e.g. "Ready for your date?!")|
 | 22 |A user is able to block another user                           | Low  | None |
 | 23 |A user is able to adjust their distance preferences            | Low  | None |
-| 24 |A user is able to delete their account                         | High | None |
+| 24 |A user is able to delete their account                         | High | Temporarily or Permanent |
 
 
