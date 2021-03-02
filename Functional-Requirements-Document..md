@@ -26,7 +26,7 @@
 | 22 |A user is able to block another user                           | Low  | None |
 | 23 |A user is able to adjust their distance preferences            | Low  | None |
 | 24 |A user is able to delete their account                         | High | Temporarily or Permanent |
-| 25 |A user is able to log in                                       | High | Temporarily or Permanent |
-| 26 |A user is able to log out                                      | High | Temporarily or Permanent |
+| 25 |A user is able to log in                                       | High | None |
+| 26 |A user is able to log out                                      | High | None |
 
 
