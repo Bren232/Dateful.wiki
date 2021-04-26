@@ -8,4 +8,5 @@
 [LogOut Sequence Diagram](https://github.com/Bren232/Dateful/wiki/LogOut-Sequence-Diagram)
 [Personal Quiz Sequence Diagram](https://github.com/Bren232/Dateful/wiki/Personal-Quiz-Sequence-Diagram)
 [Block Sequence Diagram](https://github.com/Bren232/Dateful/wiki/Block-Sequence-Diagram)
+[Calendar-Dates Sequence Diagram](https://github.com/Bren232/Dateful/wiki/Calendar-Dates-Sequence-Diagram)
 
