@@ -17,4 +17,5 @@
 [Matches Sequence Diagram](https://github.com/Bren232/Dateful/wiki/Matches-Sequence-Diagram)
 [Profile Sequence Diagram](https://github.com/Bren232/Dateful/wiki/Profile-Sequence-Diagram)
 [UpdateLocation Sequence Diagram](https://github.com/Bren232/Dateful/wiki/Update-Location-Sequence-Diagram)
+[UpdateRegistration Sequence Diagram](https://github.com/Bren232/Dateful/wiki/Update-Registration-Sequence-Diagram)
 
