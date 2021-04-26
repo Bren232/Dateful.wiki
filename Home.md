@@ -12,4 +12,5 @@
 [Calendar-Reminder Sequence Diagram](https://github.com/Bren232/Dateful/wiki/Calendar-Reminder-Sequence-Diagram)
 [Location Sequence Diagram](https://github.com/Bren232/Dateful/wiki/Location-Sequence-Diagram)
 [Delete Account Sequence Diagram](https://github.com/Bren232/Dateful/wiki/Delete-Account-Sequence-Diagram)
+[Search Bar-First/Last Name Sequence Diagram](https://github.com/Bren232/Dateful/wiki/Search-Bar-First-Last-Name-Sequence-Diagram)
 
