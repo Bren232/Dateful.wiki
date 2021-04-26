@@ -14,4 +14,5 @@
 [Delete Account Sequence Diagram](https://github.com/Bren232/Dateful/wiki/Delete-Account-Sequence-Diagram)
 [Search Bar-First/Last Name Sequence Diagram](https://github.com/Bren232/Dateful/wiki/Search-Bar-First-Last-Name-Sequence-Diagram)
 [Search Bar-Username Sequence Diagram](https://github.com/Bren232/Dateful/wiki/Search-Bar-Username-Sequence-Diagram)
+[Matches Sequence Diagram](https://github.com/Bren232/Dateful/wiki/Matches-Sequence-Diagram)
 
