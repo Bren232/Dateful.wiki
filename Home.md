@@ -1,5 +1,5 @@
 # Project Documentation for my personal app
-[Functional Requirements Document](https://github.com/Bren232/Dateful/wiki/Functional-Requirements-Document.)
+[Functional Requirements Document](https://github.com/Bren232/Dateful/wiki/Functional-Requirements-Document.) /n
 [Non-functional Requirements Document](https://github.com/Bren232/Dateful/wiki/Non-Functional-Requirements-Document.)
 [Use-Case Diagram Document](https://github.com/Bren232/Dateful/wiki/Original-Use-Case-Diagram)
 [Improved Use-Case Diagram Document](https://github.com/Bren232/Dateful/wiki/Improved-Use-Case-Diagram)
