@@ -23,4 +23,5 @@
 [UpdateUsername Sequence Diagram](https://github.com/Bren232/Dateful/wiki/Update-Username-Sequence-Diagram)
 [Post Photos Sequence Diagram](https://github.com/Bren232/Dateful/wiki/Post-Photos-Sequence-Diagram)
 [Encourage User to Post Sequence Diagram](https://github.com/Bren232/Dateful/wiki/Encourage-Users-to-Post-Sequence-Diagram)
+[Matches List Sequence Diagram](https://github.com/Bren232/Dateful/wiki/Matches-List-Sequence-Diagram)
 
